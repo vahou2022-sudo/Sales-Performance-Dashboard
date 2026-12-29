@@ -84,6 +84,8 @@ The project uses a star schema data model:
 - [Power BI Dashboard](Sales_Performance_Dashboard_Final.pbix)
 - [PDF Report](Sales_Performance_Dashboard_Final.pdf)
 - [Dashboard Preview](Dashboard_Preview.png)
+- [DAX Measures](DAX_Measures.md)
+- [Business Insights](Business_Insights.md)
 
 ## Skills Demonstrated
 
